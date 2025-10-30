@@ -19,4 +19,4 @@ Instruções de uso:
 11. Para parar o contêiner, execute:
     ```bash
     docker-compose down
-    ```# validadorSPED
+    ```
